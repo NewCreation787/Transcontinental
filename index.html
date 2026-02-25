@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcontinental Airways - Robloxia's Premier Airline</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+* { font-family: 'Open Sans', Arial, sans-serif; }
+.header-font { font-family: 'Oswald', Impact, sans-serif; }
+/* Gradients, buttons, cards, etc. */
+.hero-gradient { background: linear-gradient(180deg, #1e3a5f 0%, #2d5a87 50%, #3d7ab5 100%); }
+.nav-gradient { background: linear-gradient(180deg, #2c3e50 0%, #1a252f 100%); box-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+.btn-2015 { background: linear-gradient(180deg, #f39c12 0%, #e67e22 50%, #d35400 100%); box-shadow: 0 3px 0 #a04000, 0 5px 10px rgba(0,0,0,0.3); text-shadow:0 1px 2px rgba(0,0,0,0.3); border:1px solid #f5a623; }
+.btn-2015:hover { background: linear-gradient(180deg, #f5b041 0%, #eb984e 50%, #dc7633 100%); }
+.btn-2015:active { box-shadow:0 1px 0 #a04000; transform:translateY(2px); }
+.card-2015 { background: linear-gradient(180deg, #fff 0%, #f5f5f5 100%); box-shadow:0 2px 8px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.8); border:1px solid #ddd; border-radius:8px; }
+.route-card { background: linear-gradient(135deg, #3498db 0%, #2980b9 100%); box-shadow:0 4px 15px rgba(0,0,0,0.3); }
+.route-card:hover { transform: translateY(-3px); box-shadow:0 8px 25px rgba(0,0,0,0.4); }
+.form-input-2015 { background: linear-gradient(180deg, #f0f0f0 0%, #fff 100%); border:1px solid #bbb; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1); border-radius:4px; }
+.form-input-2015:focus { border-color:#3498db; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1),0 0 5px rgba(52,152,219,0.5); outline:none; }
+.bevel { border-top:1px solid rgba(255,255,255,0.3); border-bottom:1px solid rgba(0,0,0,0.2); }
+.plane-icon { filter: drop-shadow(0 2px 3px rgba(0,0,0,0.3)); }
+body { box-sizing: border-box; }
+</style>
+</head>
+<body class="h-full bg-gray-200">
+<div id="app-wrapper" class="w-full h-full overflow-auto" style="background: linear-gradient(180deg, #ecf0f1 0%, #bdc3c7 100%);">
+
+<!-- Top Banner -->
+<div class="bg-yellow-400 text-center py-1 text-sm font-semibold" style="background: linear-gradient(90deg, #f1c40f, #f39c12, #f1c40f);">
+  <span id="promo-text">✈️ SUMMER SALE! Book now and save up to 40% on all routes! ✈️</span>
+</div>
+
+<!-- Navigation -->
+<nav class="nav-gradient text-white">
+<div class="max-w-6xl mx-auto px-4">
+<div class="flex items-center justify-between py-3">
+  <div class="flex items-center gap-3">
+    <div class="w-12 h-12 rounded-full flex items-center justify-center" style="background: linear-gradient(180deg, #3498db, #2980b9); box-shadow:0 2px 5px rgba(0,0,0,0.3);">
+      <svg class="w-8 h-8 text-white plane-icon" viewbox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+    </div>
+    <div>
+      <h1 class="header-font text-2xl font-bold tracking-wide" style="text-shadow:0 2px 4px rgba(0,0,0,0.3);">TRANSCONTINENTAL</h1>
+      <p class="text-xs text-blue-300 -mt-1">AIRWAYS OF ROBLOXIA</p>
+    </div>
+  </div>
+  <div class="hidden md:flex items-center gap-1">
+    <a href="#" class="px-4 py-2 rounded bevel hover:bg-white/10 transition font-semibold text-sm">HOME</a>
+    <a href="#" class="px-4 py-2 rounded bevel hover:bg-white/10 transition font-semibold text-sm">BOOK FLIGHT</a>
+    <a href="#" class="px-4 py-2 rounded bevel hover:bg-white/10 transition font-semibold text-sm">DESTINATIONS</a>
+    <a href="#" class="px-4 py-2 rounded bevel hover:bg-white/10 transition font-semibold text-sm">DEALS</a>
+    <a href="#" class="px-4 py-2 rounded bevel hover:bg-white/10 transition font-semibold text-sm">CONTACT</a>
+  </div>
+  <button class="btn-2015 px-5 py-2 rounded font-bold text-white text-sm uppercase">Member Login</button>
+</div>
+</div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero-gradient text-white py-12 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+  <div class="absolute top-10 left-10 text-9xl">✈️</div>
+  <div class="absolute bottom-10 right-10 text-9xl transform rotate-45">✈️</div>
+</div>
+<div class="max-w-6xl mx-auto px-4 relative z-10">
+  <div class="text-center mb-8">
+    <h2 class="header-font text-5xl font-bold glow-text mb-2">FLY WITH ROBLOXIA'S #1 AIRLINE</h2>
+    <p id="tagline" class="text-xl text-blue-200">Connecting Robloxia to the World Since 2010</p>
+  </div>
+
+  <!-- Booking Form -->
+  <div class="card-2015 p-6 max-w-4xl mx-auto">
+    <h3 class="header-font text-2xl text-gray-800 mb-4 text-center">✈️ BOOK YOUR FLIGHT ✈️</h3>
+    <form id="booking-form" class="space-y-4">
+      <div class="grid md:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-gray-700 font-semibold mb-1 text-sm">FROM</label>
+          <select class="form-input-2015 w-full p-3 text-gray-800">
+            <option value="RBX">🏠 RBX - Robloxia International</option>
+            <option value="HNL">🌴 HNL - Honolulu</option>
+            <option value="NYC">🗽 NYC - New York City</option>
+            <option value="LHR">🇬🇧 LHR - London Heathrow</option>
+            <option value="SEA">☕ SEA - Seattle</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-gray-700 font-semibold mb-1 text-sm">TO</label>
+          <select class="form-input-2015 w-full p-3 text-gray-800">
+            <option value="HNL">🌴 HNL - Honolulu</option>
+            <option value="NYC">🗽 NYC - New York City</option>
+            <option value="LHR">🇬🇧 LHR - London Heathrow</option>
+            <option value="SEA">☕ SEA - Seattle</option>
+            <option value="RBX">🏠 RBX - Robloxia International</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div>
+          <label class="block text-gray-700 font-semibold mb-1 text-sm">DEPARTURE DATE</label>
+          <input type="date" class="form-input-2015 w-full p-3 text-gray-800">
+        </div>
+        <div>
+          <label class="block text-gray-700 font-semibold mb-1 text-sm">RETURN DATE</label>
+          <input type="date" class="form-input-2015 w-full p-3 text-gray-800">
+        </div>
+        <div>
+          <label class="block text-gray-700 font-semibold mb-1 text-sm">PASSENGERS</label>
+          <select class="form-input-2015 w-full p-3 text-gray-800">
+            <option>1 Adult</option><option>2 Adults</option><option>3 Adults</option><option>4 Adults</option>
+          </select>
+        </div>
+      </div>
+      <div class="text-center pt-2">
+        <button type="submit" class="btn-2015 px-10 py-4 rounded-lg font-bold text-white text-xl uppercase tracking-wide">🔍 Search Flights</button>
+      </div>
+    </form>
+  </div>
+</div>
+</div>
+
+<!-- Modals -->
+<div id="results-modal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50 p-4">
+  <div class="card-2015 max-w-2xl w-full max-h-[80%] overflow-auto">
+    <div class="p-6">
+      <div class="flex justify-between items-center mb-4">
+        <h3 class="header-font text-2xl text-gray-800">✈️ AVAILABLE FLIGHTS</h3>
+        <button id="close-modal" class="text-gray-500 hover:text-gray-800 text-2xl">×</button>
+      </div>
+      <div id="results-content"></div>
+    </div>
+  </div>
+</div>
+
+<div id="passenger-modal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50 p-4">
+  <div class="card-2015 max-w-md w-full">
+    <div class="p-6">
+      <h3 class="header-font text-2xl text-gray-800 mb-4">✈️ PASSENGER DETAILS</h3>
+      <form id="passenger-form" class="space-y-4">
+        <div><label class="block text-gray-700 font-semibold mb-1 text-sm">FULL NAME</label>
+        <input type="text" id="passenger-name" class="form-input-2015 w-full p-3 text-gray-800" placeholder="John Doe" required></div>
+        <div><label class="block text-gray-700 font-semibold mb-1 text-sm">EMAIL ADDRESS</label>
+        <input type="email" id="passenger-email" class="form-input-2015 w-full p-3 text-gray-800" placeholder="you@example.com" required></div>
+        <div class="bg-blue-50 p-3 rounded border border-blue-200">
+          <p class="text-sm text-gray-700"><strong>Flight:</strong> <span id="flight-summary"></span></p>
+          <p class="text-sm text-gray-700"><strong>Price:</strong> <span id="price-summary"></span></p>
+        </div>
+        <div class="flex gap-3">
+          <button type="button" id="cancel-booking" class="flex-1 px-4 py-3 rounded font-bold text-gray-700 bg-gray-200 hover:bg-gray-300">CANCEL</button>
+          <button type="submit" id="confirm-booking" class="flex-1 btn-2015 px-4 py-3 rounded text-white font-bold">BOOK NOW</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="confirmation-modal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50 p-4">
+  <div class="card-2015 max-w-md w-full text-center">
+    <div class="p-6">
+      <div class="text-6xl mb-4">✅</div>
+      <h3 class="header-font text-2xl text-gray-800 mb-2">BOOKING CONFIRMED!</h3>
+      <div class="bg-green-50 p-4 rounded border border-green-200 mb-4">
+        <p class="text-sm text-gray-700 mb-2"><strong>Confirmation ID:</strong></p>
+        <p id="confirmation-id" class="font-mono text-lg font-bold text-green-600 mb-3"></p>
+        <p class="text-xs text-gray-600">Confirmation email sent to <span id="confirmation-email"></span></p>
+      </div>
+      <p class="text-gray-600 text-sm mb-4">Your booking details have been saved!</p>
+      <button id="close-confirmation" class="btn-2015 px-6 py-3 rounded text-white font-bold w-full">DONE</button>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+let currentFlightSelection = null;
+let bookings = [];
+
+document.getElementById('booking-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  const from = this.querySelector('select:nth-of-type(1)').value;
+  const to = this.querySelector('select:nth-of-type(2)').value;
+  const departureDate = this.querySelector('input[type="date"]').value;
+  const route = `${from}-${to}`;
+  const flights = {
+    'RBX-HNL':[ { time:'08:00', arrival:'14:30', price:299, aircraft:'Airbus A321neo' }, { time:'14:00', arrival:'20:30', price:349, aircraft:'Boeing 757-200' } ],
+    'RBX-NYC':[ { time:'06:00', arrival:'10:15', price:199, aircraft:'Airbus A320 CEO' }, { time:'12:00', arrival:'16:15', price:229, aircraft:'Airbus A321neo' }, { time:'18:00', arrival:'22:15', price:179, aircraft:'Boeing 757-200' } ],
+    'RBX-LHR':[ { time:'22:00', arrival:'07:45+1', price:449, aircraft:'Boeing 757-200' }, { time:'10:00', arrival:'19:45', price:549, aircraft:'Airbus A321neo' } ],
+    'RBX-SEA':[ { time:'07:00', arrival:'10:30', price:179, aircraft:'Airbus A320 CEO' }, { time:'15:00', arrival:'18:30', price:159, aircraft:'Airbus A321neo' } ]
+  };
+  const resultsContent = document.getElementById('results-content');
+  const availableFlights = flights[route] || [];
+  if(availableFlights.length===0){
+    resultsContent.innerHTML=`<div class="text-center py-8"><div class="text-6xl mb-4">😢</div><p class="text-gray-600">No direct flights available.</p></div>`;
+  }else{
+    resultsContent.innerHTML = availableFlights.map(f => `
+      <div class="border rounded-lg p-4 hover:bg-blue-50 transition flex justify-between items-center">
+        <div>
+          <p class="font-bold text-lg">${f.time} → ${f.arrival}</p>
+          <p class="text-sm text-gray-500">${f.aircraft} • Non-stop</p>
+        </div>
+        <div class="text-right">
+          <p class="text-2xl font-bold text-green-600">R$ ${f.price}</p>
+          <button class="btn-2015 px-4 py-2 rounded text-white text-sm select-flight-btn" 
+            data-time="${f.time}" data-arrival="${f.arrival}" data-price="${f.price}" data-aircraft="${f.aircraft}" data-from="${from}" data-to="${to}" data-date="${departureDate}">SELECT</button>
+        </div>
+      </div>
+    `).join('');
+    document.querySelectorAll('.select-flight-btn').forEach(btn=>{
+      btn.addEventListener('click',function(){
+        currentFlightSelection={
+          time:this.dataset.time,
+          arrival:this.dataset.arrival,
+          price:this.dataset.price,
+          aircraft:this.dataset.aircraft,
+          from:this.dataset.from,
+          to:this.dataset.to,
+          date:this.dataset.date
+        };
+        document.getElementById('flight-summary').textContent=`${this.dataset.time} → ${this.dataset.arrival} (${this.dataset.aircraft})`;
+        document.getElementById('price-summary').textContent=`R$ ${this.dataset.price}`;
+        document.getElementById('results-modal').classList.add('hidden');
+        document.getElementById('passenger-modal').classList.remove('hidden');
+      });
+    });
+  }
+  document.getElementById('results-modal').classList.remove('hidden');
+});
+
+document.getElementById('passenger-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  const name = document.getElementById('passenger-name').value;
+  const email = document.getElementById('passenger-email').value;
+  if(!currentFlightSelection) return;
+  const id = 'TCW'+Math.random().toString(36).substr(2,9).toUpperCase();
+  const booking = {...currentFlightSelection, passenger:name, email:email, booking_id:id};
+  bookings.push(booking);
+  document.getElementById('confirmation-id').textContent=id;
+  document.getElementById('confirmation-email').textContent=email;
+  document.getElementById('passenger-modal').classList.add('hidden');
+  document.getElementById('confirmation-modal').classList.remove('hidden');
+  console.log("Booking saved:", booking);
+});
+
+document.getElementById('close-modal').addEventListener('click',()=>{ document.getElementById('results-modal').classList.add('hidden'); });
+document.getElementById('close-confirmation').addEventListener('click',()=>{ document.getElementById('confirmation-modal').classList.add('hidden'); currentFlightSelection=null; });
+document.getElementById('cancel-booking').addEventListener('click',()=>{ document.getElementById('passenger-modal').classList.add('hidden'); document.getElementById('results-modal').classList.remove('hidden'); });
+</script>
+// --- Print Ticket Feature ---
+document.getElementById('close-confirmation').addEventListener('click', ()=>{
+    document.getElementById('confirmation-modal').classList.add('hidden');
+    if(currentFlightSelection){
+        // Show print ticket modal
+        const ticketWindow = window.open('', '_blank', 'width=400,height=600');
+        ticketWindow.document.write(`
+            <html>
+            <head>
+            <title>Boarding Pass - ${currentFlightSelection.from} → ${currentFlightSelection.to}</title>
+            <style>
+                body { font-family: 'Open Sans', sans-serif; padding:20px; background:#f0f4f7; }
+                .ticket { border:2px dashed #3498db; padding:20px; border-radius:10px; background:#fff; }
+                h1 { font-family:'Oswald', sans-serif; color:#2c3e50; margin-bottom:10px; }
+                .info { margin-bottom:10px; font-size:16px; }
+                .label { font-weight:bold; color:#2980b9; }
+                .footer { margin-top:20px; font-size:12px; color:#7f8c8d; text-align:center; }
+            </style>
+            </head>
+            <body>
+            <div class="ticket">
+                <h1>🎫 TRANSCONTINENTAL AIRWAYS</h1>
+                <div class="info"><span class="label">Passenger:</span> ${currentFlightSelection.passenger}</div>
+                <div class="info"><span class="label">Flight:</span> ${currentFlightSelection.from} → ${currentFlightSelection.to}</div>
+                <div class="info"><span class="label">Date:</span> ${currentFlightSelection.date}</div>
+                <div class="info"><span class="label">Time:</span> ${currentFlightSelection.time} → ${currentFlightSelection.arrival}</div>
+                <div class="info"><span class="label">Aircraft:</span> ${currentFlightSelection.aircraft}</div>
+                <div class="info"><span class="label">Price:</span> R$ ${currentFlightSelection.price}</div>
+                <div class="info"><span class="label">Booking ID:</span> ${currentFlightSelection.booking_id}</div>
+                <div class="footer">Thank you for flying Robloxia’s #1 Airline! ✈️</div>
+            </div>
+            <script>window.print();</script>
+            </body>
+            </html>
+        `);
+        currentFlightSelection = null; // reset
+    }
+});
+</body>
+</html>
